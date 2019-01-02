@@ -81,3 +81,6 @@ Je nach Bedarf als Selfservice über Commits.
 - 20:05 Uhr, 10 min: Lightning Talk
 - 20:15 Uhr, 15 min: Networking, Announcement Pub / Restaurant
 
+- Speaker mit Abstract announcen (Meetup/Twitter/Webseite)
+- Speaker beim Meetup kur Vorstellen (Wer bist du?/Was machst du?)
+
