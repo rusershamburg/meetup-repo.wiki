@@ -6,6 +6,14 @@
 - mehr Transparenz
 - klarere Zuständigkeiten
 
+
+## Ideen für Belohnungen für Speaker
+
+- Postkarten (e.g. Malte's Hamburg Maps)
+- Sticker
+- T-Shirt
+
+
 ## Orgateam 
 
 Momentan wie folgt plus Henning und Janko soweit sie Zeit investieren können.
