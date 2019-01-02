@@ -16,7 +16,7 @@
 
 ## Orgateam 
 
-Momentan wie folgt plus Henning und Janko soweit sie Zeit investieren können.
+Momentan Malte, Ali, Peter - plus Henning und Janko soweit sie Zeit investieren können/wollen.
 
 ### Generelle Orga / Head
 
